@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 本地配置文件（如果放在项目目录中）
+.env
+*.local.json
+
+# 生成的图片（默认忽略，如需追踪可删除下面这行）
+*.png
+*.jpg
+*.jpeg
+*.webp
